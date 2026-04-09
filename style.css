@@ -87,7 +87,7 @@ nav a:hover{
 /* Startr Header */
 header{
     height:90vh;
-    background-image:linear-gradient(#2c2c2cd5,#2c2c2c5e), url("./Images/Montage-Beverly-Hills.jpg");
+    background-image:linear-gradient(#2c2c2cd5,#2c2c2c5e), url("Images/Montage-Beverly-Hills.jpg");
     background-size:cover;
     background-position: center center;
     position: relative;
@@ -191,7 +191,7 @@ section.app .container .text img{
 section.offer{
     padding:var(--main-padding) 0;
     text-align: center;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 0.6)),url("./Images/banner.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 0.6)),url("Images/banner.jpg");
     background-size: cover;
     background-position: center center;
     color:var(--main-color)
@@ -245,12 +245,12 @@ section.booking .container .top .box {
   width: calc((100% - 15px) / 2);
 }
 section.booking .container .top .box:first-child{
-    background-image:linear-gradient(rgba(0, 0, 0, 0.607),rgba(0, 0, 0, 0.607)), url("./Images/a1.webp");
+    background-image:linear-gradient(rgba(0, 0, 0, 0.607),rgba(0, 0, 0, 0.607)), url("Images/a1.webp");
     background-size:cover;
     background-position: center;
 }
 section.booking .container .top .box:last-child{
-    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)),url("./Images/a2.webp");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)),url("Images/a2.webp");
         background-size: cover;
         background-position: center;
 }
@@ -258,18 +258,18 @@ section.booking .container .bottom .box {
     width: calc((100% - 30px) / 3);
 }
 section.booking .container .bottom .box:first-child{
-    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)), url("./Images/a3.webp");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)), url("Images/a3.webp");
         background-size: cover;
         background-position: center;
 }
 section.booking .container .bottom .box:last-child {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)), url("./Images/a4.jpeg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)), url("Images/a4.jpeg");
     background-size: cover;
     background-position: center;
 }
 
 section.booking .container .bottom .box:nth-child(2) {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)), url("./Images/a5.webp");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)), url("Images/a5.webp");
     background-size: cover;
     background-position: center;
 }
