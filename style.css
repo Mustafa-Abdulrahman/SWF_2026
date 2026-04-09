@@ -1,0 +1,413 @@
+/* Global Style */
+:root {
+    --font-color: #2C2C2C;
+    --main-color: #F3F4F4;
+    --back-color: #612D53;
+    --main-padding: 80px
+}
+body{
+    font-family: poppins;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    transition: 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--font-color)
+}
+
+img {
+    width: 100%;
+}
+/* Global Style */
+
+/*start  Nav Styling */
+nav{
+    background-color:var(--main-color);
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    max-height: 90px;
+    padding:0 var(--main-padding);
+    box-shadow: 0px 0px 10px #0000005e;
+    ;
+}
+
+nav .left{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    width:40%;
+}
+
+nav .left .logo{
+    max-width: 100px;
+}
+nav .left ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .left ul li a{
+    display: block;
+    padding: 16px;
+}
+
+nav .right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 60%;
+}
+
+nav .right ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .right ul li a{
+    padding:16px;
+    display: block;
+}
+nav a:hover{
+    background-color: var(--font-color);
+    color:var(--main-color)
+}
+/*end  Nav Styling */
+/* Startr Header */
+header{
+    height:90vh;
+    background-image:linear-gradient(#2c2c2cd5,#2c2c2c5e), url("./Images/Montage-Beverly-Hills.jpg");
+    background-size:cover;
+    background-position: center center;
+    position: relative;
+  
+}
+header .centerbox{
+    width:80%;
+    position: absolute;;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    background-color: transparent;
+    padding:50px 80px;
+    box-shadow: 0 0  25px rgba(0, 0, 0, 0.522);
+    color:var(--main-color);
+    text-align: center;
+}
+header .centerbox h1{
+    font-size:2.5em;
+}
+header .centerbox p{
+    margin:1em;
+
+}
+header .centerbox button{
+    padding:1em 2em;
+    border: 2px solid var(--main-color);
+    background-color: transparent;
+    color:var(--main-color);
+}
+/* end Header */
+
+/* start Section Card */
+section.Cards{
+    padding:var(--main-padding) 0;
+    background-color: var(--main-color);
+    color:var(--font-color)
+}
+section.Cards .container{
+width:85%;
+margin:0 auto;
+display: flex;
+align-items: center;
+justify-content: space-between;
+flex-wrap: wrap;
+gap:15px
+
+}
+section.Cards .container .box{
+    width:calc((100% - 30px) / 3);
+    border:2px solid black;
+    transition: 0s;
+}
+section.Cards .container .box .text {
+    padding: 10px
+}
+
+section.Cards .container .box .text p {
+    margin: 12px 0;
+}
+section.Cards .container .box .text ul.info {
+    margin-top: 12px;;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* end Section Card */
+
+
+/* Start App Section */
+section.app{
+    padding:var(--main-padding) 0;
+    background-color: #d2d2d2;
+    color: var(--font-color);
+}
+section.app .container{
+    width:75%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+section.app .container .img{
+    width:45%
+}
+section.app .container .text{}
+section.app .container .text span{}
+section.app .container .text h2{
+    margin: 12px 0;;
+}
+section.app .container .text p{
+    margin-bottom:12px ;
+}
+section.app .container .text img{
+    width:100px
+}
+/* End App Section */
+
+/* Start Offer Section */
+section.offer{
+    padding:var(--main-padding) 0;
+    text-align: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 0.6)),url("./Images/banner.jpg");
+    background-size: cover;
+    background-position: center center;
+    color:var(--main-color)
+}
+section.offer h2{
+    margin:12px 0;
+}
+section.offer h2 span{
+    color: red;
+}
+section.offer button{
+    color:var(--main-color)
+    ;padding:16px 32px;
+    border:2px solid var(--main-color);
+    background-color: transparent;
+}
+section.offer button:hover{
+    background-color: var(--font-color);
+    cursor:pointer;
+}
+/* emd Offer Section */
+
+/* Start Booking Section */
+
+section.booking{
+    background-color: var(--main-color);
+    padding:var(--main-padding) 0;
+}
+section.booking .container{
+    width:85%;
+    margin: 0 auto;;
+}
+section.booking .container .book{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:15px;
+    
+}
+section.booking .container .book .box{
+    height: 30vh;
+    padding:2em;
+    color:var(--main-color)
+
+}
+
+section.booking .container .top {
+  margin-bottom: 1em;
+}
+section.booking .container .top .box {
+  width: calc((100% - 15px) / 2);
+}
+section.booking .container .top .box:first-child{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.607),rgba(0, 0, 0, 0.607)), url("./Images/a1.webp");
+    background-size:cover;
+    background-position: center;
+}
+section.booking .container .top .box:last-child{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)),url("./Images/a2.webp");
+        background-size: cover;
+        background-position: center;
+}
+section.booking .container .bottom .box {
+    width: calc((100% - 30px) / 3);
+}
+section.booking .container .bottom .box:first-child{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)), url("./Images/a3.webp");
+        background-size: cover;
+        background-position: center;
+}
+section.booking .container .bottom .box:last-child {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)), url("./Images/a4.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+section.booking .container .bottom .box:nth-child(2) {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.607), rgba(0, 0, 0, 0.607)), url("./Images/a5.webp");
+    background-size: cover;
+    background-position: center;
+}
+section.booking .container .book .box button{
+display: block;
+padding:1em 2em;
+border:2px solid var(--main-color);
+background-color: transparent;
+font-weight: bold;;
+color:var(--main-color);
+margin-top: 1em;
+}
+/* end Booking Section */
+
+/* Start Footer */
+section.footer{
+    background-color: var(--font-color);
+    color:var(--main-color);
+    padding: var(--main-padding) 0;
+}
+section.footer .container{
+    width:85%;
+    margin:0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+section.footer .container > ul > li:first-child{
+    font-size: 1.5em;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 1em;
+    position: relative;
+    
+}
+section.footer .container >  ul>  li:first-child::after {
+content: "";
+    display: block;
+    width: 75px;
+    height: 2px;
+    background-color: var(--main-color);
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+
+}
+section.footer .container ul li ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+footer{
+    padding: 1em;
+    text-align: center;
+    font-size: 1em;
+    font-weight: bold;
+    color:var(--main-color);
+    background-color:var(--font-color) ;
+}
+/* end Footer */
+/* Responsive */
+@media (min-width:0px) and (max-width:767px) {
+    section.Cards .container .box {
+        width: 100%;
+
+    }
+
+    nav {
+        flex-direction: column;
+        justify-content: center;
+        max-height: 500px
+    }
+
+    nav .left {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    nav .left ul {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    nav .right {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    nav .right ul {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+        section.booking .container .book {
+           flex-direction: column;
+           justify-content: center;
+    
+        }
+    
+        section.booking .container .book .box {
+           width:100%
+        }
+        section.app .container{
+            flex-direction: column;
+                justify-content: center;
+                text-align: center;
+        }
+                section.app .container .img{
+                    width: 80%;
+                }
+        
+}
+
+@media (min-width:768px) and (max-width:1023px) {
+    section.Cards .container .box {
+        width: calc((100% - 15px) / 2);
+    }
+
+    nav {
+        flex-direction: column;
+        justify-content: center;
+        max-height: 500px
+    }
+
+    nav .left {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    nav .right {
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+@media (min-width:1024px) and (max-width:1400px) {
+    section.Cards .container .box {
+        width: calc((100% - 30px) / 3)
+    }
+}
+/* Responsive */
