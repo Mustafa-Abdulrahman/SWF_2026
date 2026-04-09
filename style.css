@@ -380,6 +380,14 @@ footer{
                 section.app .container .img{
                     width: 80%;
                 }
+                *{
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                }
+                .footer{
+                    text-align: center;
+                }
         
 }
 
